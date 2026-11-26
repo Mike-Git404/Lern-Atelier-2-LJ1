@@ -26,5 +26,11 @@ Mein Ziel für die zweite Lernperiode ist, das ich die Grundlagen von Pygame ken
 
 ## Tag 5 20.11.2026
 ### Ziele:
-1. [ ] Am Projekt arbeiten, so das wir fast fertig sind damit
-2. [ ] Die übrige Zeit ins Freifach investieren.
+1. [x] Am Projekt arbeiten, so das wir fast fertig sind damit
+2. [x] Die übrige Zeit ins Freifach investieren.
+
+## Tag 6 27.11.2026
+### Ziele:
+1. [ ] Das Projekt soweit abschliessen, das die nur noch die Präsentation gemacht werden muss
+2. [ ] Im Modul 162 die Mission 1741 fertig bearbeiten
+3. [ ] Am Freifach weiterarbeiten 
