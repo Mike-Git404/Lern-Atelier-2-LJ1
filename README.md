@@ -38,4 +38,4 @@ Mein Ziel für die zweite Lernperiode ist, das ich die Grundlagen von Pygame ken
 ## Tag 7 4.12.2026
 ### Ziele
 1. [ ] Im Modul 162 die Mission 6955 fertig machen sowie 6961 abschliessen.
- 
+2. [ ] Das TicTacToe Programm versuchen fertig zu schreiben und somit mein Freifach abschliessen.
